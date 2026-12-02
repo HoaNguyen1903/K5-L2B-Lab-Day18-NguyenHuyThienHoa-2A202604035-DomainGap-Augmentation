@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu4, bật thêm mosaic=0.8 và mixup=0.1 (augmentation nâng cao) để tăng khả năng phát hiện vật nhỏ và vật bị che khuất.",
+  "real": 2,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.3, "translate": 0.1, "mosaic": 0.8, "mixup": 0.1},
+  "offline": {},
+  "iterations": 600,
+  "imgsz": 480,
+  "freeze": 10
+}

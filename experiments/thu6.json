@@ -1,0 +1,10 @@
+{
+  "note": "Lọc bỏ ảnh sương mù (fog=0), dùng FDA đổi phong cách ảnh synth sang ảnh thật, dán thêm car/person nhỏ và tăng imgsz=640, iterations=800.",
+  "real": 3,
+  "synth": {"count": 120, "fog": 0},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.4, "scale": 0.3, "translate": 0.1, "mosaic": 0.8},
+  "offline": {"copies": 1, "apply_to": "synth", "style": "fda", "paste_car": 3, "paste_person": 2, "brightness": 0.2, "contrast": 0.2},
+  "iterations": 800,
+  "imgsz": 640,
+  "freeze": 10
+}

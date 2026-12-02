@@ -1,0 +1,10 @@
+{
+  "note": "Giảm synth.count từ 200 xuống 100 để giảm tỉ lệ ảnh mô phỏng lấn át ảnh thật và đo sự thay đổi AP50.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
