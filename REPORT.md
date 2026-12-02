@@ -20,14 +20,14 @@ Lỗi gán nhãn phổ biến ở bộ prelabel từ YOLO26x là gán nhầm ng�
 
 > Lấy số liệu từ hàng `synth_only` trong `compare`. Điền AP50 synth trừ AP50 thật vào dòng dưới, làm tròn đến một chữ số thập phân. Dẫn tên ảnh có vật bị bỏ sót và nêu một khác biệt giữa ảnh thật với ảnh mô phỏng.
 
-Domain gap (điểm AP50): …
+Domain gap (điểm AP50): 64.7
 
 | Baseline | AP50 thật | AP50 car (ảnh thật) | AP50 person (ảnh thật) | AP50 synth |
 |---|---:|---:|---:|---:|
-| real_only | … | … | … | … |
-| synth_only | … | … | … | … |
+| real_only | 41.8 | 60.1 | 23.4 | 83.2 |
+| synth_only | 30.8 | 39.8 | 21.9 | 95.5 |
 
-…
+`synth_only` đạt 95.5 AP50 trên ảnh mô phỏng nhưng chỉ đạt 30.8 AP50 trên ảnh thật (chênh lệch 64.7 điểm). Trong `results/synth_only_misses.jpg`, ở ảnh `r028.jpg` model bỏ sót hàng loạt xe đỗ và người đi bộ trong vùng bóng râm dưới hàng cây, thậm chí bỏ sót cả xe SUV trắng lớn ở sát góc phải; ở `r020.jpg` model cũng bỏ sót các xe ở xa hai bên ngã tư. Nguyên nhân là do khác biệt miền dữ liệu: ảnh mô phỏng CARLA có bề mặt CG mượt, ánh sáng đồng đều hoặc tối/sương mù nhân tạo và thường chỉ có 1–2 vật thể tách biệt, trong khi ảnh thật có độ tương phản nắng–bóng râm gắt, phản chiếu kính lái và nhiều xe đỗ san sát đa dạng kiểu dáng.
 
 ## 3. Quá trình thử nghiệm
 
